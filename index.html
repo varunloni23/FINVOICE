@@ -1,9 +1,8 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CryptoVerse - The Future of Digital Finance</title>
+    <title>FINVOICE - The Future of Digital Finance</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +13,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <span class="logo-text">CRYPTOVERSE</span>
+                <span class="logo-text">FINVOICE</span>
             </div>
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link">Home</a></li>
@@ -24,7 +23,7 @@
                 <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
             </ul>
             <div class="nav-cta">
-                <button class="btn btn-primary">Connect Wallet</button>
+                <a href="#contact" class="btn btn-primary">Contact Us</a>
             </div>
             <div class="hamburger">
                 <span></span>
@@ -39,68 +38,93 @@
         <div class="hero-canvas" id="canvas-container"></div>
         <div class="hero-content">
             <h1 class="hero-title">
-                <span class="gradient-text">Unlock the Power</span><br>
-                of Decentralized Finance
+                <span class="gradient-text">Ultimate AI-Powered</span><br>
+                Voice Finance Assistant
             </h1>
             <p class="hero-subtitle">
-                Join the revolution of blockchain technology and experience seamless, 
-                secure, and transparent financial transactions.
+                FinVoice is your AI-Powered voice assistant that manages expenses, grows your wealth, kills debt, and secures your future.
             </p>
             <div class="hero-buttons">
-                <button class="btn btn-glow">Get Started</button>
+                <button class="btn btn-glow" id="get-started-btn">Get Started</button>
                 <button class="btn btn-outline">Learn More</button>
-            </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <h3>$2.5B+</h3>
-                    <p>Total Volume</p>
-                </div>
-                <div class="stat">
-                    <h3>150K+</h3>
-                    <p>Active Users</p>
-                </div>
-                <div class="stat">
-                    <h3>99.9%</h3>
-                    <p>Uptime</p>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- Features Section -->
     <section id="features" class="features">
-        <div class="container">
-            <h2 class="section-title">Why Choose CryptoVerse?</h2>
-            <div class="features-grid">
+        <h2 class="section-title">Features to Showcase</h2>
+        
+        <!-- First Row - Scrolling Left -->
+        <div class="features-scroll-container">
+            <div class="features-scroll scroll-left">
                 <div class="feature-card">
-                    <div class="feature-icon">🔒</div>
-                    <h3>Secure & Transparent</h3>
-                    <p>Military-grade encryption and blockchain transparency ensure your assets are always safe.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>Lightning Fast</h3>
-                    <p>Execute transactions in milliseconds with our optimized blockchain infrastructure.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💎</div>
-                    <h3>Low Fees</h3>
-                    <p>Enjoy minimal transaction fees compared to traditional financial systems.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌍</div>
-                    <h3>Global Access</h3>
-                    <p>Access your funds from anywhere in the world, 24/7, without restrictions.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🤝</div>
-                    <h3>Community Driven</h3>
-                    <p>Governed by the community, for the community. Your voice matters.</p>
+                    <div class="feature-icon">💸</div>
+                    <h3>Expense & Cash Flow Analysis</h3>
+                    <p>Track spending in real-time, detect overspending, and get instant alerts.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">📈</div>
-                    <h3>Yield Farming</h3>
-                    <p>Maximize your returns with our advanced DeFi yield farming strategies.</p>
+                    <h3>Smart Investment Advisory</h3>
+                    <p>AI-powered suggestions for SIPs, stocks, ETFs, and crypto.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Goal Planning</h3>
+                    <p>Plan for car, home, or retirement with tailored savings strategies.</p>
+                </div>
+                <!-- Duplicate cards for seamless infinite scroll -->
+                <div class="feature-card">
+                    <div class="feature-icon">💸</div>
+                    <h3>Expense & Cash Flow Analysis</h3>
+                    <p>Track spending in real-time, detect overspending, and get instant alerts.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Smart Investment Advisory</h3>
+                    <p>AI-powered suggestions for SIPs, stocks, ETFs, and crypto.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Goal Planning</h3>
+                    <p>Plan for car, home, or retirement with tailored savings strategies.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Second Row - Scrolling Right -->
+        <div class="features-scroll-container">
+            <div class="features-scroll scroll-right">
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3>Debt & Credit Card Optimization</h3>
+                    <p>Repay smarter, reduce interest, and maximize rewards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Blockchain Security</h3>
+                    <p>Every transaction immutably logged on Polygon Mumbai testnet.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Premium Analytics</h3>
+                    <p>Advanced financial insights and personalized recommendations for wealth growth.</p>
+                </div>
+                <!-- Duplicate cards for seamless infinite scroll -->
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3>Debt & Credit Card Optimization</h3>
+                    <p>Repay smarter, reduce interest, and maximize rewards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Blockchain Security</h3>
+                    <p>Every transaction immutably logged on Polygon Mumbai testnet.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Premium Analytics</h3>
+                    <p>Advanced financial insights and personalized recommendations for wealth growth.</p>
                 </div>
             </div>
         </div>
@@ -109,32 +133,40 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2 class="section-title">Building the Future of Finance</h2>
-                    <p>CryptoVerse is more than just a platform – it's a movement towards financial freedom and inclusion. Our mission is to democratize access to financial services through blockchain technology.</p>
-                    <p>With cutting-edge smart contracts, innovative DeFi solutions, and a passionate community, we're creating an ecosystem where everyone can participate in the global economy.</p>
-                    <div class="about-features">
-                        <div class="about-feature">
-                            <span class="check">✓</span> Audited Smart Contracts
-                        </div>
-                        <div class="about-feature">
-                            <span class="check">✓</span> Multi-Chain Support
-                        </div>
-                        <div class="about-feature">
-                            <span class="check">✓</span> DAO Governance
-                        </div>
-                        <div class="about-feature">
-                            <span class="check">✓</span> Insurance Fund
-                        </div>
+            <div class="about-content-centered">
+                <div class="about-text-centered">
+                    <h2 class="section-title animate-on-scroll">🔗 "Revolutionizing Trust with Blockchain"</h2>
+                    
+                    <div class="about-intro animate-on-scroll animate-delay-1">
+                        <p class="intro-text">At <span class="brand-highlight">FINVOICE</span>, we are not just building technology.</p>
+                        <p class="intro-text-emphasis">We are engineering the future of trust.</p>
                     </div>
-                </div>
-                <div class="about-image">
-                    <div class="gradient-box">
-                        <div class="inner-content">
-                            <h3>Join Our Community</h3>
-                            <p>50,000+ members strong</p>
-                            <button class="btn btn-primary">Join Discord</button>
+                    
+                    <div class="about-description animate-on-scroll animate-delay-2">
+                        <p>We are a team of young innovators passionate about creating solutions that go beyond hackathons and deliver real-world impact.</p>
+                        <p>Our expertise in <span class="tech-highlight">Blockchain</span>, <span class="tech-highlight">AI</span>, and <span class="tech-highlight">Data Science</span> drives us to solve problems in finance, governance, and supply chains—making systems transparent, secure, and tamper-proof.</p>
+                    </div>
+                    
+                    <div class="mission-statement animate-on-scroll animate-delay-3">
+                        <p class="mission-text">🚀 <strong>Our Mission:</strong> To create a world where data is trustworthy, transparent, and accessible to all.</p>
+                    </div>
+                    
+                    <div class="closing-line animate-on-scroll animate-delay-4">
+                        <p class="typewriter-text" id="typewriter">"We don't just build projects. We build revolutions."</p>
+                    </div>
+                    
+                    <div class="about-features-centered animate-on-scroll animate-delay-5">
+                        <div class="about-feature">
+                            <span class="check">✓</span> Blockchain Innovation
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span> AI-Powered Solutions
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span> Data Science Excellence
+                        </div>
+                        <div class="about-feature">
+                            <span class="check">✓</span> Real-World Impact
                         </div>
                     </div>
                 </div>
@@ -145,45 +177,150 @@
     <!-- Tokenomics Section -->
     <section id="tokenomics" class="tokenomics">
         <div class="container">
-            <h2 class="section-title">Tokenomics</h2>
-            <div class="token-grid">
-                <div class="token-card">
-                    <h3>Total Supply</h3>
-                    <p class="token-value">1,000,000,000</p>
-                    <p class="token-label">CVS Tokens</p>
-                </div>
-                <div class="token-card">
-                    <h3>Circulating Supply</h3>
-                    <p class="token-value">450,000,000</p>
-                    <p class="token-label">CVS Tokens</p>
-                </div>
-                <div class="token-card">
-                    <h3>Market Cap</h3>
-                    <p class="token-value">$125M</p>
-                    <p class="token-label">USD</p>
-                </div>
+            <div class="tokenomics-header">
+                <h2 class="section-title animate-on-scroll">🪙 FINVOICE Token Ecosystem</h2>
+                <p class="tokenomics-subtitle animate-on-scroll animate-delay-1">
+                    Powering the future of decentralized finance with transparency, utility, and community governance
+                </p>
             </div>
-            <div class="distribution">
-                <h3>Token Distribution</h3>
-                <div class="distribution-grid">
-                    <div class="distribution-item">
-                        <div class="distribution-bar" style="--percentage: 40%"></div>
-                        <span>Community Rewards - 40%</span>
+
+            <!-- Token Utility Section -->
+            <div class="token-utility animate-on-scroll animate-delay-2">
+                <h3 class="utility-title">💎 Token Utility - Why It Exists</h3>
+                <div class="utility-grid">
+                    <div class="utility-card">
+                        <div class="utility-icon">🚀</div>
+                        <h4>Platform Access</h4>
+                        <p>Premium features, advanced analytics, and priority support for token holders</p>
                     </div>
-                    <div class="distribution-item">
-                        <div class="distribution-bar" style="--percentage: 25%"></div>
-                        <span>Development - 25%</span>
+                    <div class="utility-card">
+                        <div class="utility-icon">🎁</div>
+                        <h4>Reward Mechanism</h4>
+                        <p>Earn tokens for platform engagement, referrals, and community contributions</p>
                     </div>
-                    <div class="distribution-item">
-                        <div class="distribution-bar" style="--percentage: 20%"></div>
-                        <span>Liquidity Pool - 20%</span>
+                    <div class="utility-card">
+                        <div class="utility-icon">⚡</div>
+                        <h4>Transaction Fees</h4>
+                        <p>Reduced fees and governance voting rights for active token holders</p>
                     </div>
-                    <div class="distribution-item">
-                        <div class="distribution-bar" style="--percentage: 15%"></div>
-                        <span>Team & Advisors - 15%</span>
+                    <div class="utility-card">
+                        <div class="utility-icon">🔐</div>
+                        <h4>Proof of Authenticity</h4>
+                        <p>Verify ownership and authenticity of financial data and transactions</p>
                     </div>
                 </div>
             </div>
+
+            <!-- Supply Model -->
+            <div class="supply-model animate-on-scroll animate-delay-4">
+                <h3 class="supply-title">⚖️ Supply Model</h3>
+                <div class="supply-info">
+                    <div class="supply-card main-supply">
+                        <div class="supply-icon">🔒</div>
+                        <h4>Fixed Supply Model</h4>
+                        <p class="supply-amount">100,000,000 FINV</p>
+                        <p>Capped supply ensures long-term scarcity and value appreciation for all holders</p>
+                    </div>
+                    <div class="supply-features">
+                        <div class="feature-item">
+                            <span class="feature-check">✅</span>
+                            <span>No inflation risk</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-check">✅</span>
+                            <span>Deflationary mechanics</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-check">✅</span>
+                            <span>Burn mechanism for scarcity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Incentives & Rewards -->
+            <div class="incentives-section animate-on-scroll animate-delay-5">
+                <h3 class="incentives-title">🎯 Incentives & Rewards</h3>
+                <div class="incentives-grid">
+                    <div class="incentive-card">
+                        <div class="incentive-icon">💰</div>
+                        <h4>Staking Rewards</h4>
+                        <p>Earn up to 12% APY by staking tokens and supporting network security</p>
+                        <div class="reward-rate">12% APY</div>
+                    </div>
+                    <div class="incentive-card">
+                        <div class="incentive-icon">🏆</div>
+                        <h4>Contribution Rewards</h4>
+                        <p>Validators, data providers, and active users earn additional token rewards</p>
+                        <div class="reward-rate">Variable</div>
+                    </div>
+                    <div class="incentive-card">
+                        <div class="incentive-icon">💸</div>
+                        <h4>Fee Discounts</h4>
+                        <p>Token holders enjoy reduced transaction fees and premium service access</p>
+                        <div class="reward-rate">Up to 50%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Governance -->
+            <div class="governance-section animate-on-scroll animate-delay-6">
+                <h3 class="governance-title">🗳️ Governance & Community</h3>
+                <div class="governance-content">
+                    <div class="governance-info">
+                        <h4>Decentralized Decision Making</h4>
+                        <p>Token holders have voting power to shape the future of FINVOICE platform through our DAO governance system.</p>
+                        <div class="governance-features">
+                            <div class="gov-feature">
+                                <span class="gov-icon">📝</span>
+                                <span>Propose new features and upgrades</span>
+                            </div>
+                            <div class="gov-feature">
+                                <span class="gov-icon">🗳️</span>
+                                <span>Vote on platform policies and parameters</span>
+                            </div>
+                            <div class="gov-feature">
+                                <span class="gov-icon">🏛️</span>
+                                <span>Future DAO integration for full autonomy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="governance-visual">
+                        <div class="dao-circle">
+                            <div class="dao-center">DAO</div>
+                            <div class="dao-nodes">
+                                <div class="node">👥</div>
+                                <div class="node">🔗</div>
+                                <div class="node">💡</div>
+                                <div class="node">🚀</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Security & Transparency -->
+            <div class="security-section animate-on-scroll animate-delay-7">
+                <h3 class="security-title">🔐 Security & Transparency</h3>
+                <div class="security-grid">
+                    <div class="security-card">
+                        <div class="security-icon">📋</div>
+                        <h4>ERC-20 Standard</h4>
+                        <p>Fully compliant with industry standards for maximum compatibility and security</p>
+                    </div>
+                    <div class="security-card">
+                        <div class="security-icon">🛡️</div>
+                        <h4>Audited Contracts</h4>
+                        <p>Smart contracts audited by leading security firms for ultimate protection</p>
+                    </div>
+                    <div class="security-card">
+                        <div class="security-icon">🔍</div>
+                        <h4>On-Chain Transparency</h4>
+                        <p>All transactions and data verifiable in real-time on the blockchain</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
@@ -193,46 +330,47 @@
             <h2 class="section-title">Roadmap</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Q1 2024 - Foundation</h3>
-                        <ul>
-                            <li>Platform Launch</li>
-                            <li>Smart Contract Audit</li>
-                            <li>Initial DEX Offering</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Q2 2024 - Expansion</h3>
-                        <ul>
-                            <li>Mobile App Release</li>
-                            <li>Staking Platform</li>
-                            <li>Partnership Announcements</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
                     <div class="timeline-marker active"></div>
                     <div class="timeline-content">
-                        <h3>Q3 2024 - Innovation</h3>
+                        <h3>Phase 1 - Research & Foundation (Q1 2025)</h3>
                         <ul>
-                            <li>NFT Marketplace</li>
-                            <li>Cross-chain Bridge</li>
-                            <li>DAO Governance Launch</li>
+                            <li>Finalize smart contract design and auditing</li>
+                            <li>Build core features: Land registry/finance data contracts</li>
+                            <li>Launch frontend MVP with wallet connection</li>
                         </ul>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3>Q4 2024 - Ecosystem</h3>
+                        <h3>Phase 2 - Beta Launch (Q2 2025)</h3>
                         <ul>
-                            <li>DeFi Suite Launch</li>
-                            <li>Institutional Partnerships</li>
-                            <li>Global Expansion</li>
+                            <li>Onboard pilot users (students, businesses, or government test case)</li>
+                            <li>Implement real-time dashboard with analytics</li>
+                            <li>Add tokenomics system for transactions</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 3 - Expansion (Q3 2025)</h3>
+                        <ul>
+                            <li>Multi-chain integration (Ethereum, Polygon, Solana)</li>
+                            <li>Mobile-first interface</li>
+                            <li>Start partnerships with local authorities / financial institutions</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Phase 4 - Global Adoption (Q4 2025 and Beyond)</h3>
+                        <ul>
+                            <li>Full AI + Blockchain integration for predictive insights</li>
+                            <li>Launch DAO governance model</li>
+                            <li>Expand use cases: Healthcare, finance, supply chain</li>
+                            <li>Community incentives & rewards program</li>
                         </ul>
                     </div>
                 </div>
@@ -244,9 +382,76 @@
     <section class="cta">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Start Your Crypto Journey?</h2>
-                <p>Join thousands of users who are already part of the revolution</p>
-                <button class="btn btn-glow-large">Launch App</button>
+                <h2>Ready to Transform Your Financial Data Management?</h2>
+                <p>Join the future of blockchain-powered financial solutions and smart contract automation</p>
+                <button class="btn btn-glow-large" id="cta-get-started-btn">Get Started Today</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="contact-subtitle">Ready to revolutionize your financial data management? Let's connect!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <a href="mailto:team@finvoice.ai">team@finvoice.ai</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <a href="tel:+917666800589">+91 7666 800 589</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🌍</div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>India | Building the Future of FinTech</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-contact">
+                        <h4>Follow Our Journey</h4>
+                        <div class="social-links-contact">
+                            <a href="#" aria-label="Twitter" class="social-link">𝕏</a>
+                            <a href="#" aria-label="LinkedIn" class="social-link">💼</a>
+                            <a href="#" aria-label="GitHub" class="social-link">⚡</a>
+                            <a href="#" aria-label="Telegram" class="social-link">✈️</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <div class="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-glow">Send Message</button>
+                        </form>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -256,8 +461,8 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3 class="footer-logo">CRYPTOVERSE</h3>
-                    <p>Empowering the future of decentralized finance</p>
+                    <h3 class="footer-logo">FINVOICE</h3>
+                    <p>Empowering the future of blockchain-powered financial solutions</p>
                     <div class="social-links">
                         <a href="#" aria-label="Twitter">𝕏</a>
                         <a href="#" aria-label="Discord">💬</a>
@@ -266,35 +471,35 @@
                     </div>
                 </div>
                 <div class="footer-section">
-                    <h4>Product</h4>
+                    <h4>Platform</h4>
                     <ul>
-                        <li><a href="#">Features</a></li>
-                        <li><a href="#">Tokenomics</a></li>
-                        <li><a href="#">Roadmap</a></li>
-                        <li><a href="#">Whitepaper</a></li>
+                        <li><a href="#features">Smart Contracts</a></li>
+                        <li><a href="#tokenomics">Tokenomics</a></li>
+                        <li><a href="#roadmap">Development Roadmap</a></li>
+                        <li><a href="#">Land Registry Solutions</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Resources</h4>
+                    <h4>Solutions</h4>
                     <ul>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">API</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Financial Data Management</a></li>
+                        <li><a href="#">AI-Powered Analytics</a></li>
+                        <li><a href="#">Multi-Chain Integration</a></li>
+                        <li><a href="#">DAO Governance</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Company</h4>
+                    <h4>Support & Contact</h4>
                     <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Press Kit</a></li>
-                        <li><a href="#">Contact</a></li>
+                        <li><a href="mailto:team@finvoice.ai">team@finvoice.ai</a></li>
+                        <li><a href="tel:+917666800589">+91 7666 800 589</a></li>
+                        <li><a href="mailto:team@finvoice.ai">General Inquiries</a></li>
+                        <li><a href="mailto:team@finvoice.ai">Technical Support</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 CryptoVerse. All rights reserved.</p>
+                <p>&copy; 2025 FINVOICE. All rights reserved.</p>
                 <div class="footer-links">
                     <a href="#">Privacy Policy</a>
                     <a href="#">Terms of Service</a>

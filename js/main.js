@@ -317,11 +317,196 @@ const textAnimationObserver = new IntersectionObserver((entries) => {
                     element.classList.add('animate-fade-in-up');
                 }, index * 150);
             }
+            
+            // About scroll animations
+            if (element.classList.contains('animate-on-scroll')) {
+                element.classList.add('animate');
+                
+                // Trigger typewriter effect for closing line
+                if (element.classList.contains('closing-line')) {
+                    const typewriterElement = element.querySelector('#typewriter');
+                    if (typewriterElement && !typewriterElement.classList.contains('typed')) {
+                        typewriterElement.classList.add('typed');
+                        setTimeout(() => {
+                            startTypewriterEffect(typewriterElement);
+                        }, 800);
+                    }
+                }
+            }
         }
     });
 }, {
     threshold: 0.2,
     rootMargin: '0px 0px -50px 0px'
+});
+
+// Enhanced typewriter effect for about section
+function startTypewriterEffect(element) {
+    const originalText = element.textContent;
+    element.textContent = '';
+    element.style.opacity = '1';
+    element.style.borderRight = '2px solid var(--primary-color)';
+    let i = 0;
+    
+    function type() {
+        if (i < originalText.length) {
+            element.textContent += originalText.charAt(i);
+            i++;
+            setTimeout(type, 50); // Faster typing speed
+        } else {
+            // Stop blinking cursor after typing is complete
+            setTimeout(() => {
+                element.style.borderRight = 'none';
+            }, 1000);
+        }
+    }
+    type();
+}
+
+// Tokenomics animations and interactions
+function initTokenomicsAnimations() {
+    // Pie chart hover interactions
+    const legendItems = document.querySelectorAll('.legend-item');
+    const pieChart = document.querySelector('.pie-chart');
+    
+    if (legendItems.length && pieChart) {
+        legendItems.forEach((item, index) => {
+            item.addEventListener('mouseenter', () => {
+                // Highlight the corresponding pie slice
+                pieChart.style.filter = 'brightness(0.7)';
+                const sliceNumber = item.getAttribute('data-slice');
+                // Add highlighting effect (this would require more complex SVG implementation)
+                item.style.transform = 'translateX(15px) scale(1.05)';
+            });
+            
+            item.addEventListener('mouseleave', () => {
+                pieChart.style.filter = 'brightness(1)';
+                item.style.transform = 'translateX(0) scale(1)';
+            });
+        });
+    }
+    
+    // Animate counters in utility cards
+    const utilityCards = document.querySelectorAll('.utility-card');
+    const incentiveCards = document.querySelectorAll('.incentive-card');
+    
+    // Add staggered animation to utility cards
+    utilityCards.forEach((card, index) => {
+        card.style.animationDelay = `${index * 0.2}s`;
+        card.classList.add('animate-slide-in-up');
+    });
+    
+    // Add hover sound effect simulation (visual feedback)
+    [...utilityCards, ...incentiveCards].forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            card.style.transform = 'translateY(-10px) scale(1.02)';
+        });
+        
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+    
+    // Animate the DAO circle
+    const daoCircle = document.querySelector('.dao-circle');
+    if (daoCircle) {
+        // Add pause on hover
+        daoCircle.addEventListener('mouseenter', () => {
+            daoCircle.style.animationPlayState = 'paused';
+        });
+        
+        daoCircle.addEventListener('mouseleave', () => {
+            daoCircle.style.animationPlayState = 'running';
+        });
+    }
+    
+    // Add scroll-triggered animations for pie chart
+    const chartObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const pieChart = entry.target.querySelector('.pie-chart');
+                if (pieChart) {
+                    pieChart.style.animation = 'pieChartReveal 2s ease-out forwards';
+                }
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    const chartContainer = document.querySelector('.chart-container');
+    if (chartContainer) {
+        chartObserver.observe(chartContainer);
+    }
+}
+
+// Add CSS animation for pie chart reveal
+const pieChartStyle = document.createElement('style');
+pieChartStyle.textContent = `
+    @keyframes pieChartReveal {
+        0% {
+            transform: scale(0) rotate(-180deg);
+            opacity: 0;
+        }
+        50% {
+            transform: scale(1.1) rotate(0deg);
+            opacity: 0.8;
+        }
+        100% {
+            transform: scale(1) rotate(0deg);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes animate-slide-in-up {
+        0% {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .animate-slide-in-up {
+        animation: animate-slide-in-up 0.6s ease-out forwards;
+    }
+`;
+document.head.appendChild(pieChartStyle);
+
+// Contact form functionality
+function openContactForm() {
+    alert('Contact form would open here. For now, please email us at:\n\n' +
+          'General Info: info@finvoice.com\n' +
+          'Technical Support: support@finvoice.com\n' +
+          'Partnerships: partnerships@finvoice.com');
+}
+
+// Contact form submission
+document.addEventListener('DOMContentLoaded', function() {
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Create mailto link
+            const mailtoLink = `mailto:team@finvoice.ai?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+            
+            // Open email client
+            window.location.href = mailtoLink;
+            
+            // Show success message
+            alert('Thank you for your message! Your email client should open now. If it doesn\'t, please email us directly at team@finvoice.ai');
+            
+            // Reset form
+            contactForm.reset();
+        });
+    }
 });
 
 // Observe elements for text animations
@@ -355,6 +540,14 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.about-feature').forEach(feature => {
         textAnimationObserver.observe(feature);
     });
+    
+    // Observe about section scroll animations
+    document.querySelectorAll('.animate-on-scroll').forEach(element => {
+        textAnimationObserver.observe(element);
+    });
+    
+    // Initialize tokenomics animations
+    initTokenomicsAnimations();
     
     // Special effects for hero section
     setTimeout(() => {
@@ -415,3 +608,53 @@ document.addEventListener('DOMContentLoaded', () => {
 // Console message
 console.log('%c Welcome to CryptoVerse! 🚀', 'color: #e39b00; font-size: 20px; font-weight: bold;');
 console.log('%c The future of decentralized finance', 'color: #6432ff; font-size: 14px;');
+
+// Get Started button functionality
+document.addEventListener('DOMContentLoaded', () => {
+    // Main Get Started button in hero section
+    const getStartedBtn = document.getElementById('get-started-btn');
+    if (getStartedBtn) {
+        getStartedBtn.addEventListener('click', () => {
+            window.open('http://localhost:3000', '_blank');
+        });
+    }
+    
+    // CTA Get Started button
+    const ctaGetStartedBtn = document.getElementById('cta-get-started-btn');
+    if (ctaGetStartedBtn) {
+        ctaGetStartedBtn.addEventListener('click', () => {
+            window.open('http://localhost:3000', '_blank');
+        });
+    }
+});
+
+// Simple Features Scroll - No lag, just smooth CSS animations
+document.addEventListener('DOMContentLoaded', () => {
+    // Pause scroll animations on hover for better UX
+    const scrollContainers = document.querySelectorAll('.features-scroll-container');
+    
+    scrollContainers.forEach(container => {
+        const scrollElement = container.querySelector('.features-scroll');
+        
+        container.addEventListener('mouseenter', () => {
+            if (scrollElement) {
+                scrollElement.style.animationPlayState = 'paused';
+            }
+        });
+        
+        container.addEventListener('mouseleave', () => {
+            if (scrollElement) {
+                scrollElement.style.animationPlayState = 'running';
+            }
+        });
+    });
+    
+    // Optional: Reduce motion for users who prefer it
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const scrollElements = document.querySelectorAll('.features-scroll');
+        scrollElements.forEach(element => {
+            element.style.animation = 'none';
+        });
+    }
+});
+//varun//
